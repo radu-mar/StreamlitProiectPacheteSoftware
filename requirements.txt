@@ -1,0 +1,10 @@
+numpy
+pandas
+geopandas
+plotly
+statsmodels
+streamlit
+scikit-learn
+shapely
+fiona
+pyproj
